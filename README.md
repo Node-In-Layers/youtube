@@ -1,5 +1,8 @@
 # YouTube - A Node In Layers Package
 
+![Unit Tests](https://github.com/Node-In-Layers/youtube/actions/workflows/ut.yml/badge.svg?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/Node-In-Layers/youtube/badge.svg?branch=main)](https://coveralls.io/github/Node-In-Layers/youtube?branch=main)
+
 A Node In Layers Package for accessing Youtube.
 
 Adds Youtube capabilities to a Node in Layers systems, with a `nil-youtube` command-line application for downloading videos and extracted audio.
